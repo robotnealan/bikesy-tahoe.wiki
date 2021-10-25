@@ -20,6 +20,7 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 - Default zoom should be less, so that we see Truckee.
 - About Bikesy link on the left. Should add About Bike Coalition?
 - Hide or customize the WelcomeModal ([PR](https://github.com/brendannee/bikesy/pull/27))
+- I think we might want some sort of "email us at info@tahoebike.org with feedback about this map" somewhere on the page, instead of the currently broken feedback modal
 
 ### Routing
 
