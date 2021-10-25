@@ -29,7 +29,7 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 
 ### Map Layers
 
-- Add system for optional map layer configuration.
+- Add system for optional map layer configuration. (https://github.com/robotnealan/bikesy-tahoe/pull/1)
   - Different regions will want different map layers.
   - Should be able to choose what we want by editing a config file.
   - Support option for different layer style choices in different regions
@@ -49,6 +49,7 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 ### Structure
 
 - Consider partially backing out [this commit](https://github.com/brendannee/bikesy/commit/960a17062127921c885ce0c6acc73fd95c7bd086), checking in regional config files so that we have source control for local configuration, but still don't have secrets checked into the repo. Otherwise the .env configuration might get too big, containing valuable content outside of source control.
+  - Started here: https://github.com/robotnealan/bikesy-tahoe/pull/1
 
 ### Analytics
 
