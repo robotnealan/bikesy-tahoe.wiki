@@ -35,6 +35,7 @@ _Scrappy issue tracker -- Edit this list as we make progress_
   - Support option for different layer style choices in different regions
 - GeoJSON layers (bike paths, bike lanes, bike routes) don't show up in Tahoe.
   - Add GeoJSON files from Tahoe Bike Map?
+  - Consider adding these to Mapbox Studio instead as the data store?
 - Needs Icon layer support
   - Bike Lockers recently removed from Bikesy, so now there are no Icon layers in SF. 
   - Tahoe needs construction, bike shops, bike parking
