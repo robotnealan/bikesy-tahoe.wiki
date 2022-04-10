@@ -62,3 +62,4 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 - Upgrade mapbox-gl-js (loaded by script tag from index.js) from 1.10.1 to latest 2.7.0
 - Consider what to do with all the "extra" web content in the pages directory. Not relevant to Tahoe
 - Move the map zoom toggle widget to the top left. 
+- Favicon
