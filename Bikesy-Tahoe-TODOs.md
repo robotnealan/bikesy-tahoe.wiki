@@ -16,11 +16,10 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 
 ### Local Content
 
-- Logo in the top left says Bikesy not Tahoe Bike Map
 - Default zoom should be less, so that we see Truckee.
 - About Bikesy link on the left. Should add About Bike Coalition?
-- Hide or customize the WelcomeModal ([PR](https://github.com/brendannee/bikesy/pull/27))
 - I think we might want some sort of "email us at info@tahoebike.org with feedback about this map" somewhere on the page, instead of the currently broken feedback modal
+- Region specific favicon
 
 ### Routing
 
@@ -28,24 +27,24 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 - Test to make sure fetching routing directions works in Tahoe. Blocked by the above issue.
 
 ### Map Layers
+- First PR in progress https://github.com/brendannee/bikesy/pull/40
 
-- Add system for optional map layer configuration. (https://github.com/robotnealan/bikesy-tahoe/pull/1)
-  - Different regions will want different map layers.
-  - Should be able to choose what we want by editing a config file.
-  - Support option for different layer style choices in different regions
-- GeoJSON layers (bike paths, bike lanes, bike routes) don't show up in Tahoe.
-  - Add GeoJSON files from Tahoe Bike Map?
-  - Consider adding these to Mapbox Studio instead as the data store?
-- Needs Icon layer support
-  - Bike Lockers recently removed from Bikesy, so now there are no Icon layers in SF. 
-  - Tahoe needs construction, bike shops, bike parking
-  - Popups on icon click need to look like the do on Tahoe Bike Map, including bike parking images.
+
+- Evaluate the version control story for geojson data stored in mapbox studio instead of the git repo. It has been nice to be able to see a diff. Can we still get that, now that we are loading from mapbox studio? Should I set up another process for keeping track of changes?
+- Add feature to click markers to see popups
+- Further tweaking of layer styles for aesthetic preference, given the new mapbox gl rendering
+- Upload Winter GeoJSON layer to Mapbox and get that layer working
+- Tweak the aesthetic of the construction icon in the legend
+
+
 
 ### Bugs
 
 - Print this map generates almost completely blank pages. Maybe mapbox isn't rendering right to print?
 - Consider locking the map view to 2D, north up. 
 - "Hill Relucance: A reasonable route" doesn't fit in the sidebar width
+- Elevation profile doesn't render. Click two points for start and end points to test it
+- layers are ordered chronologically. Is this what we want?
 
 ### Structure
 
@@ -62,4 +61,3 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 - Upgrade mapbox-gl-js (loaded by script tag from index.js) from 1.10.1 to latest 2.7.0
 - Consider what to do with all the "extra" web content in the pages directory. Not relevant to Tahoe
 - Move the map zoom toggle widget to the top left. 
-- Favicon
