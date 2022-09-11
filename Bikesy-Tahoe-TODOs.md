@@ -42,7 +42,7 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 
 - Print this map generates almost completely blank pages. Maybe mapbox isn't rendering right to print?
 - Consider locking the map view to 2D, north up. 
-- "Hill Relucance: A reasonable route" doesn't fit in the sidebar width
+- "Hill Relucance: A reasonable route" doesn't fit in the sidebar width (Did Brendan already fix this?)
 - Elevation profile doesn't render. Click two points for start and end points to test it
 - layers are ordered chronologically. Is this what we want?
 
@@ -58,6 +58,5 @@ _Scrappy issue tracker -- Edit this list as we make progress_
 
 ## Misc
 
-- Upgrade mapbox-gl-js (loaded by script tag from index.js) from 1.10.1 to latest 2.7.0
 - Consider what to do with all the "extra" web content in the pages directory. Not relevant to Tahoe
 - Move the map zoom toggle widget to the top left. 
